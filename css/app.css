@@ -1,0 +1,50 @@
+
+:root {
+    --primary-color: #555;
+    --secondary-color: #333;
+    --text-color: #000;
+    --light-gray: #ddd;
+    --accent-color: #666;
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    --border-radius: 4px;
+    --spacing-unit: 1rem;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light-gray);
+    color: var(--text-color);
+    margin: 0;
+    padding: var(--spacing-unit);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: #ccc;
+    border: 1px solid #999;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--text-color);
+    font-size: 2rem;
+}
+
+.btn-cadastro {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #888;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #666;
+    border-radius: var(--border-radius);
+}
+
+.btn-cadastro:hover {
+    background-color: #666;
+}
+
+

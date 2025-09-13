@@ -1,0 +1,21 @@
+.book-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+    padding-bottom: var(--spacing-unit);
+    text-align: center;
+    border: 1px solid #999;
+}
+
+.book-card .book-info {
+    padding: 0 1rem;
+}
+
+
+.book-card--featured {
+    border: 2px solid #666;
+    background-color: #f0f0f0;
+}
